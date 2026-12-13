@@ -1,18 +1,32 @@
 # Politique de confidentialité — Onjou?
 
-Dernière mise à jour : 11 décembre 2026
+Dernière mise à jour : 13 décembre 2026
 
 Onjou? est une application de jeux de soirée éditée par Loan Exilie. Elle se joue à plusieurs sur un seul téléphone, sans compte.
 
-## Aucune donnée collectée
+## En bref
 
-L'éditeur ne collecte, ne reçoit et ne partage aucune donnée personnelle. L'application ne contient ni publicité, ni outil de mesure d'audience, ni traceur de l'éditeur. Deux services tiers reçoivent des données directement depuis votre téléphone : RevenueCat pour les achats et YouTube pour un jeu (voir ci-dessous).
+Aucun compte, aucun nom ni e-mail demandé, aucune publicité de l'éditeur, aucun suivi d'une application à l'autre. Les prénoms des joueurs, les noms de groupes et ce que vous écrivez ne sont jamais envoyés à l'éditeur. L'éditeur reçoit des statistiques d'utilisation anonymes (que vous pouvez désactiver) et des rapports de plantage. Les services tiers concernés sont décrits ci-dessous.
 
 ## Ce qui reste sur votre téléphone
 
 Pour fonctionner, l'application enregistre sur votre appareil : les prénoms et couleurs des joueurs, les noms de vos groupes, les textes saisis pendant les parties, la partie ou la soirée en cours, les podiums des 50 dernières soirées et vos réglages. Ces données ne sont pas envoyées à l'éditeur.
 
 Si la sauvegarde Android est activée sur votre appareil, ces données peuvent être incluses dans la sauvegarde de votre compte Google, gérée par Google selon sa propre politique de confidentialité.
+
+## Statistiques d'utilisation : PostHog
+
+Pour savoir quels jeux sont joués, l'application envoie à PostHog (serveurs dans l'Union européenne) : l'ouverture de l'application ; le début, la fin ou l'abandon d'une partie (jeu, nombre de joueurs, packs, partie dans une soirée ou non, durée) ; le début et la fin d'une soirée (nombre de joueurs et de jeux) ; la consultation et l'achat d'un pack. S'y ajoutent un identifiant aléatoire propre à l'installation (13 mois au maximum) et des informations techniques (modèle, système, version de l'application, langue). Aucun prénom, nom de groupe ou texte saisi n'est envoyé. La localisation n'est pas déduite de l'adresse IP, aucun profil n'est créé et l'écran n'est pas enregistré. Les données sont conservées 25 mois au maximum.
+
+Ces statistiques sont activées par défaut. Vous pouvez les désactiver à tout moment dans les réglages de l'application, « Statistiques d'utilisation ». [Politique de confidentialité de PostHog](https://posthog.com/privacy).
+
+## Plantages et performances : Sentry
+
+Pour corriger les bugs, l'application envoie à Sentry des rapports de plantage et d'erreur, des journaux techniques et des mesures de performance : description de l'erreur, écrans traversés, modèle de l'appareil, système, version de l'application et un identifiant aléatoire de l'installation. L'application retire les prénoms, les noms de groupes et les textes saisis avant l'envoi. Ces données servent uniquement au bon fonctionnement de l'application. [Politique de confidentialité de Sentry](https://sentry.io/privacy/).
+
+## Notifications : Firebase Cloud Messaging
+
+Les notifications (nouveaux jeux et packs) ne sont envoyées que si vous les acceptez. Firebase Cloud Messaging, un service de Google, reçoit alors un identifiant de l'installation et un jeton de notification, ainsi que des informations techniques. L'éditeur ne conserve pas ce jeton. Vous pouvez les désactiver dans les réglages de l'application, « Notifications », ce qui supprime le jeton. [Confidentialité de Firebase](https://firebase.google.com/support/privacy).
 
 ## Achats : RevenueCat
 
@@ -30,6 +44,7 @@ L'éditeur ne reçoit aucune de ces données. L'application n'accède pas à vot
 
 - **Photos / stockage** : uniquement pour enregistrer l'image d'un podium quand vous le demandez. L'application ne consulte pas vos photos.
 - **Vibration** : retour tactile pendant les jeux.
+- **Notifications** : uniquement si vous les acceptez.
 
 ## Partage
 
@@ -37,7 +52,7 @@ L'image d'un podium ne quitte votre téléphone que si vous choisissez de la par
 
 ## Supprimer vos données
 
-Vous pouvez supprimer une soirée depuis l'historique. Désinstaller l'application, ou effacer ses données dans les réglages du téléphone, supprime tout ce qu'elle a enregistré sur l'appareil. Pour les données reçues par RevenueCat ou Google, adressez-vous à ces services selon leurs politiques.
+Vous pouvez supprimer une soirée depuis l'historique. Désinstaller l'application, ou effacer ses données dans les réglages du téléphone, supprime tout ce qu'elle a enregistré sur l'appareil. Pour les données reçues par PostHog, Sentry, Firebase ou RevenueCat, écrivez à l'adresse ci-dessous ; comme elles ne sont liées à aucun nom, il peut être impossible de retrouver les vôtres. Pour YouTube, adressez-vous à Google.
 
 ## Contact
 
@@ -47,19 +62,33 @@ exilieloan@gmail.com
 
 # Privacy policy — Onjou?
 
-Last updated: December 11, 2026
+Last updated: December 13, 2026
 
 Onjou? is a party game app published by Loan Exilie. Several players share a single phone, with no account.
 
-## No data collected
+## In short
 
-The publisher does not collect, receive or share any personal data. The app contains no advertising, analytics or trackers of the publisher. Two third-party services receive data directly from your phone: RevenueCat for purchases and YouTube for one game (see below).
+No account, no name or e-mail asked, no advertising from the publisher, no tracking across apps. Player first names, group names and what you type are never sent to the publisher. The publisher receives anonymous usage statistics (which you can turn off) and crash reports. The third-party services involved are described below.
 
 ## What stays on your phone
 
 To work, the app stores on your device: player first names and colors, group names, text typed during games, the game or evening in progress, the podiums of the last 50 evenings and your settings. None of it is sent to the publisher.
 
 If Android backup is turned on, this data may be included in your Google account backup, which Google handles under its own privacy policy.
+
+## Usage statistics: PostHog
+
+To know which games are played, the app sends to PostHog (servers in the European Union): the app being opened; a game started, finished or abandoned (game, number of players, packs, whether it is part of an evening, duration); an evening started and finished (number of players and games); a pack viewed and bought. Along with them go a random identifier of the installation (13 months at most) and technical information (model, system, app version, language). No first name, group name or typed text is sent. No location is derived from the IP address, no profile is created and the screen is not recorded. The data is kept 25 months at most.
+
+These statistics are on by default. You can turn them off at any time in the app settings, “Statistiques d'utilisation”. [PostHog's privacy policy](https://posthog.com/privacy).
+
+## Crashes and performance: Sentry
+
+To fix bugs, the app sends to Sentry crash and error reports, technical logs and performance measurements: description of the error, screens visited, device model, system, app version and a random identifier of the installation. The app removes first names, group names and typed text before sending. This data is only used to keep the app working. [Sentry's privacy policy](https://sentry.io/privacy/).
+
+## Notifications: Firebase Cloud Messaging
+
+Notifications (new games and packs) are sent only if you accept them. Firebase Cloud Messaging, a Google service, then receives an identifier of the installation and a notification token, along with technical information. The publisher does not keep this token. You can turn them off in the app settings, “Notifications”, which deletes the token. [Privacy in Firebase](https://firebase.google.com/support/privacy).
 
 ## Purchases: RevenueCat
 
@@ -77,6 +106,7 @@ The publisher receives none of this data. The app does not access your YouTube o
 
 - **Photos / storage**: only to save a podium picture when you ask. The app does not look at your photos.
 - **Vibration**: haptic feedback during games.
+- **Notifications**: only if you accept them.
 
 ## Sharing
 
@@ -84,7 +114,7 @@ A podium picture leaves your phone only if you choose to share it, with the app 
 
 ## Deleting your data
 
-You can delete an evening from the history. Uninstalling the app, or clearing its data in the phone settings, removes everything it stored on the device. For data received by RevenueCat or Google, contact those services under their own policies.
+You can delete an evening from the history. Uninstalling the app, or clearing its data in the phone settings, removes everything it stored on the device. For data received by PostHog, Sentry, Firebase or RevenueCat, write to the address below; since it is linked to no name, it may be impossible to find yours. For YouTube, contact Google.
 
 ## Contact
 
