@@ -1,6 +1,6 @@
-# Politique de confidentialité — Onjou?
+# Politique de confidentialité — Onjou? {#fr}
 
-Dernière mise à jour : 13 décembre 2026
+Dernière mise à jour : 16 décembre 2026
 
 Onjou? est une application de jeux de soirée éditée par Loan Exilie. Elle se joue à plusieurs sur un seul téléphone, sans compte.
 
@@ -46,9 +46,13 @@ L'éditeur ne reçoit aucune de ces données. L'application n'accède pas à vot
 - **Vibration** : retour tactile pendant les jeux.
 - **Notifications** : uniquement si vous les acceptez.
 
-## Partage
+## Partage, export et liens
 
 L'image d'un podium ne quitte votre téléphone que si vous choisissez de la partager, avec l'application de votre choix.
+
+Les réglages permettent d'exporter vos groupes et l'historique des soirées dans un fichier, et d'en importer un. Le fichier est créé sur votre téléphone et ne le quitte que si vous le partagez vous-même ; l'éditeur ne le reçoit pas.
+
+L'application peut vous proposer de la noter : la notation passe par l'App Store ou Google Play, pas par l'éditeur. Les liens vers Instagram, YouTube ou Google ouvrent un autre service, qui applique sa propre politique de confidentialité.
 
 ## Supprimer vos données
 
@@ -60,9 +64,9 @@ exilieloan@gmail.com
 
 ---
 
-# Privacy policy — Onjou?
+# Privacy policy — Onjou? {#en}
 
-Last updated: December 13, 2026
+Last updated: December 16, 2026
 
 Onjou? is a party game app published by Loan Exilie. Several players share a single phone, with no account.
 
@@ -108,9 +112,13 @@ The publisher receives none of this data. The app does not access your YouTube o
 - **Vibration**: haptic feedback during games.
 - **Notifications**: only if you accept them.
 
-## Sharing
+## Sharing, export and links
 
 A podium picture leaves your phone only if you choose to share it, with the app you pick.
+
+The settings let you export your groups and the evening history to a file, and import one. The file is created on your phone and only leaves it if you share it yourself; the publisher does not receive it.
+
+The app may offer to rate it: rating goes through the App Store or Google Play, not the publisher. Links to Instagram, YouTube or Google open another service, which applies its own privacy policy.
 
 ## Deleting your data
 
